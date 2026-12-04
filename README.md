@@ -1,4 +1,4 @@
-![dotfiles](PXL_20260605_200435932_1008x567.jpg "Workstation Station: June 05, 2026")
+![dotfiles](GP__0021_1796411217180~3.JPG "Workstation Station: December 04, 2026")
 
 > Workstation Station
 
