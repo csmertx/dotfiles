@@ -27,4 +27,4 @@ elif phase < 22.0:
 else:
     label = "🌘"
 
-print(f"Moon: {illumination}% {label} ️ ")
+print(f"Moon: {illumination}% {label} |")
